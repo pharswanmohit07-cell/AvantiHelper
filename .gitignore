@@ -1,0 +1,9 @@
+# Local signing material and packaged extension output
+*.pem
+*.crx
+
+# Dependencies
+node_modules/
+
+# macOS metadata
+.DS_Store
